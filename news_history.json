@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "summary": "[This smell startup says its AI nose is as good as a human’s](https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/)  一家名為 Osmo 的新創公司，正致力於開發全球首個基於 AI 的「嗅覺基礎模型」"
-  },
-  {
     "date": "2026-11-20",
     "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 近日發布了 Rubin CPX 解決方案，這是一款"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-11-28",
     "summary": "[駭客成功入侵美國空軍雲端平台，最新高知名度網路攻擊事件](https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack)  美國空軍近期發現，其內部雲端運算平台 Cloud One 遭到網路攻擊者入侵。此平台主要用於運行管理彈藥和防空雷達等關鍵"
+  },
+  {
+    "date": "2026-11-29",
+    "summary": "[How cutting-edge prosthetics can help probe the human mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/)  新一代尖端義肢技術正被開發，不僅旨"
   }
 ]
