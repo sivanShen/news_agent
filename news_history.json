@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 近日發布了 Rubin CPX 解決方案，這是一款"
-  },
-  {
     "date": "2026-11-21",
     "summary": "[Daniel Ek 投資 AI 研究者創立的核融合新創公司，揭示其發展藍圖](https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/)  Spotify 創辦人 Daniel Ek 近日宣布，將投資由一位 AI 研究者創立的核"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-11-29",
     "summary": "[How cutting-edge prosthetics can help probe the human mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/)  新一代尖端義肢技術正被開發，不僅旨"
+  },
+  {
+    "date": "2026-11-30",
+    "summary": "[Unpacking the Mystery of Getting Chip Allocation From Nvidia](https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia)  Nvidia 執行長黃仁勳一直密切關注其 AI 晶片的分配情況，特別是如何在眾多雲端客戶之間"
   }
 ]
