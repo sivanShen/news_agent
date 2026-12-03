@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "summary": "[xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise](https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/)  許多關於 xAI Colossus 1 的"
-  },
-  {
     "date": "2026-11-24",
     "summary": "[Anthropic 推出 Claude Ship，賦予 AI 代理程式碼審查、修復與批准能力](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)  Anthropic 近日推出了一項名為 Claude Sh"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-02",
     "summary": "[How new materials can beat copper for internal chip wiring](https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/)  隨著半導體製程不斷微縮，電晶體之間的內部導線連接已成為影響晶片效能的關鍵瓶"
+  },
+  {
+    "date": "2026-12-03",
+    "summary": "[The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)  美國國家安全局近日針對後量子密碼學發布了六個關鍵步驟指南，旨在協助各"
   }
 ]
