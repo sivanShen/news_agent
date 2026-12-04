@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "summary": "[Anthropic 推出 Claude Ship，賦予 AI 代理程式碼審查、修復與批准能力](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)  Anthropic 近日推出了一項名為 Claude Sh"
-  },
-  {
     "date": "2026-11-25",
     "summary": "[Data centers are getting their own natural gas power plants](https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/)  資料中心營運的一大挑戰是取得電網連接許可，等待時間可能長達十年。為加速因應 AI 運算需求的爆炸性增長，部分開發商正"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-03",
     "summary": "[The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)  美國國家安全局近日針對後量子密碼學發布了六個關鍵步驟指南，旨在協助各"
+  },
+  {
+    "date": "2026-12-04",
+    "summary": "[xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise](https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/)  隨著 AI 運算規模持續以驚人速度擴張，電"
   }
 ]
