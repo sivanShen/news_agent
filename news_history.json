@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "summary": "[Data centers are getting their own natural gas power plants](https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/)  資料中心營運的一大挑戰是取得電網連接許可，等待時間可能長達十年。為加速因應 AI 運算需求的爆炸性增長，部分開發商正"
-  },
-  {
     "date": "2026-11-26",
     "summary": "[Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck](https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/)  AI 運算正日益成為科技發展的核心動力。近期市場動態顯示，華為在提升其昇騰系"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-04",
     "summary": "[xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise](https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/)  隨著 AI 運算規模持續以驚人速度擴張，電"
+  },
+  {
+    "date": "2026-12-05",
+    "summary": "[TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)  面對全球市場對半導體晶片近乎枯竭"
   }
 ]
