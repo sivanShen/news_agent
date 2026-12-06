@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "summary": "[Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck](https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/)  AI 運算正日益成為科技發展的核心動力。近期市場動態顯示，華為在提升其昇騰系"
-  },
-  {
     "date": "2026-11-27",
     "summary": "[The next generation of bionic hands is here—and they can feel](https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/)  新一代仿生手技術取得了突破性進展，能夠"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-05",
     "summary": "[TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)  面對全球市場對半導體晶片近乎枯竭"
+  },
+  {
+    "date": "2026-12-06",
+    "summary": "[Anthropic, OpenAI Issue Rare Joint Statement on Cryptography](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)  人工智慧領域的兩大巨頭 Anthropic 與 OpenAI 罕見發表聯合"
   }
 ]
