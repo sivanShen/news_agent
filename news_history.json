@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "summary": "[駭客成功入侵美國空軍雲端平台，最新高知名度網路攻擊事件](https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack)  美國空軍近期發現，其內部雲端運算平台 Cloud One 遭到網路攻擊者入侵。此平台主要用於運行管理彈藥和防空雷達等關鍵"
-  },
-  {
     "date": "2026-11-29",
     "summary": "[How cutting-edge prosthetics can help probe the human mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/)  新一代尖端義肢技術正被開發，不僅旨"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-07",
     "summary": "[Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck](https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/)  隨著人工智慧運算需求持續擴大，算力已成為決定技術發展的核心關鍵。在晶片製造產"
+  },
+  {
+    "date": "2026-12-08",
+    "summary": "[Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details](https://www.theinformation.com/briefings/nvidia-ceo-general-conversal-diverge-chip-export-compliance-details)  Nvidia 執行長與總法律顧問在"
   }
 ]
