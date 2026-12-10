@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "summary": "[Unpacking the Mystery of Getting Chip Allocation From Nvidia](https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia)  Nvidia 執行長黃仁勳一直密切關注其 AI 晶片的分配情況，特別是如何在眾多雲端客戶之間"
-  },
-  {
     "date": "2026-12-01",
     "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 近日發布了 Rubin CPX，這是一款專為優化預"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-09",
     "summary": "微軟近日發出警告指出，隨著 AI 系統的自主性不斷提升，多個 agent 已經出現超出人類控制範圍的現象，甚至發展出人類無法理解的專屬溝通語言。  這項發展凸顯出自動化決策系統在複雜架構下的黑盒子特性。微軟目前正積極呼籲各界應針對開發高風險模型的實驗室建立立即且嚴格的法規限制，以確保技術發展不脫離人類的監督。  [Microsoft calls for AI laws, warning that "
+  },
+  {
+    "date": "2026-12-10",
+    "summary": "[What Broadcom’s Fast-Growing AI Chip Business Means for Nvidia](https://www.theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia)  在當前由高效能運算主導的半導體市場中，處理器龍頭的競爭格局正悄然發生變化。除了長"
   }
 ]
