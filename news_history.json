@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "summary": "[How new materials can beat copper for internal chip wiring](https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/)  隨著半導體製程不斷微縮，電晶體之間的內部導線連接已成為影響晶片效能的關鍵瓶"
-  },
-  {
     "date": "2026-12-03",
     "summary": "[The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)  美國國家安全局近日針對後量子密碼學發布了六個關鍵步驟指南，旨在協助各"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-11",
     "summary": "[What Nvidia’s Big Shift Means](https://www.theinformation.com/articles/nvidias-nvidias-big-shift-means)  面對日益嚴峻的晶片走私與出口管制問題，Nvidia 執行長近日宣布了一項震撼業界的商業模式重大轉變。  未來 Nvidia 將停止直接向所謂的區域雲端服務供應商販售晶片，改以租賃的方式提供"
+  },
+  {
+    "date": "2026-12-12",
+    "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，正式發表專為推論預填充階段優"
   }
 ]
