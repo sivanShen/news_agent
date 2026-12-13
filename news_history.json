@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "summary": "[The NSA's six steps to prepare for post-quantum cryptography](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)  美國國家安全局近日針對後量子密碼學發布了六個關鍵步驟指南，旨在協助各"
-  },
-  {
     "date": "2026-12-04",
     "summary": "[xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise](https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/)  隨著 AI 運算規模持續以驚人速度擴張，電"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-12",
     "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，正式發表專為推論預填充階段優"
+  },
+  {
+    "date": "2026-12-13",
+    "summary": "美國商務部近日發布一項全新的出口管制規則，針對量子運算技術建立嚴格的許可證審查制度。  這項新規涵蓋四大關鍵領域，其中特別針對能夠將電腦冷卻至極低溫度的超大型氦氣冷凍系統、特定晶片設計軟體以及光學設備。隨著量子技術逐漸從理論走向實際應用，相關的硬體設施與供應鏈安全已成為大國之間科技博弈的核心焦點。這項政策將對全球量子硬體的研發與設備供應鏈帶來深遠影響。  [Trump Administration"
   }
 ]
