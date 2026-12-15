@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "summary": "[TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)  面對全球市場對半導體晶片近乎枯竭"
-  },
-  {
     "date": "2026-12-06",
     "summary": "[Anthropic, OpenAI Issue Rare Joint Statement on Cryptography](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)  人工智慧領域的兩大巨頭 Anthropic 與 OpenAI 罕見發表聯合"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-14",
     "summary": "中國商務部近日宣布將一間荷蘭半導體設備製造商艾司摩爾的德國供應商，從出口管制清單中移除。這項決策是在中國領導人與德國總理進行高級別會談後做出，顯示出北京試圖透過外交手段來緩解貿易緊張局勢，並確保關鍵半導體供應鏈的穩定與設備零組件的持續輸入。  [China Removes ASML’s German Supplier From Export Control List](https://www.th"
+  },
+  {
+    "date": "2026-12-15",
+    "summary": "xAI 規劃建造全球首座達到千兆瓦級別的超大規模資料中心 Colossus 2。這項突破性的基礎設施工程不僅延續其在 AI 訓練叢集規模上的領先地位，更導入獨特的強化學習方法與龐大資本募集計畫。  在超大規模運算設施的建置中，電力供應與散熱架構向來是電機工程領域面臨的最嚴苛挑戰。如何有效管理千兆瓦級別的龐大功耗，並確保資料中心內部數十萬顆高效能晶片在高速運轉下的訊號完整性與電源分配網路穩定，將是決"
   }
 ]
