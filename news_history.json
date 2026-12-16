@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "summary": "[Anthropic, OpenAI Issue Rare Joint Statement on Cryptography](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)  人工智慧領域的兩大巨頭 Anthropic 與 OpenAI 罕見發表聯合"
-  },
-  {
     "date": "2026-12-07",
     "summary": "[Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck](https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/)  隨著人工智慧運算需求持續擴大，算力已成為決定技術發展的核心關鍵。在晶片製造產"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-15",
     "summary": "xAI 規劃建造全球首座達到千兆瓦級別的超大規模資料中心 Colossus 2。這項突破性的基礎設施工程不僅延續其在 AI 訓練叢集規模上的領先地位，更導入獨特的強化學習方法與龐大資本募集計畫。  在超大規模運算設施的建置中，電力供應與散熱架構向來是電機工程領域面臨的最嚴苛挑戰。如何有效管理千兆瓦級別的龐大功耗，並確保資料中心內部數十萬顆高效能晶片在高速運轉下的訊號完整性與電源分配網路穩定，將是決"
+  },
+  {
+    "date": "2026-12-16",
+    "summary": "[TSMC Picks Texas for New $22.6 Billion U.S. Plant](https://www.theinformation.com/briefings/tsmc-picks-texas-new-22-6-billion-u-s-chip-plant)  台積電持續擴大在美國的半導體製造布局，德州州長近日正式宣布，台積電已選定德州布拉佐斯縣作為全新晶圓廠的建設位址。"
   }
 ]
