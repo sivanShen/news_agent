@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，正式發表專為推論預填充階段優"
-  },
-  {
     "date": "2026-12-13",
     "summary": "美國商務部近日發布一項全新的出口管制規則，針對量子運算技術建立嚴格的許可證審查制度。  這項新規涵蓋四大關鍵領域，其中特別針對能夠將電腦冷卻至極低溫度的超大型氦氣冷凍系統、特定晶片設計軟體以及光學設備。隨著量子技術逐漸從理論走向實際應用，相關的硬體設施與供應鏈安全已成為大國之間科技博弈的核心焦點。這項政策將對全球量子硬體的研發與設備供應鏈帶來深遠影響。  [Trump Administration"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-21",
     "summary": "[Washington’s China Crackdown Throw Asian Data Centers Into Chaos](https://www.theinformation.com/articles/washingtons-china-crackdown-throws-asian-data-centers-chaos)  美國商務部近期針對海外資料中心發布一項新規定，要求美國境外的資"
+  },
+  {
+    "date": "2026-12-22",
+    "summary": "[Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)  Anthropic 近日釋出超過 250 項由模型自動生成的科學猜想，涵蓋基因體學與自體免疫疾病等領域。  這項進"
   }
 ]
