@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "summary": "中國商務部近日宣布將一間荷蘭半導體設備製造商艾司摩爾的德國供應商，從出口管制清單中移除。這項決策是在中國領導人與德國總理進行高級別會談後做出，顯示出北京試圖透過外交手段來緩解貿易緊張局勢，並確保關鍵半導體供應鏈的穩定與設備零組件的持續輸入。  [China Removes ASML’s German Supplier From Export Control List](https://www.th"
-  },
-  {
     "date": "2026-12-15",
     "summary": "xAI 規劃建造全球首座達到千兆瓦級別的超大規模資料中心 Colossus 2。這項突破性的基礎設施工程不僅延續其在 AI 訓練叢集規模上的領先地位，更導入獨特的強化學習方法與龐大資本募集計畫。  在超大規模運算設施的建置中，電力供應與散熱架構向來是電機工程領域面臨的最嚴苛挑戰。如何有效管理千兆瓦級別的龐大功耗，並確保資料中心內部數十萬顆高效能晶片在高速運轉下的訊號完整性與電源分配網路穩定，將是決"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-23",
     "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，近期正式發表 Rubin C"
+  },
+  {
+    "date": "2026-12-24",
+    "summary": "[Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)  當前前端實驗室的運作模式正經歷巨大轉變。根據獨立研究"
   }
 ]
