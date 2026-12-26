@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "summary": "[TSMC Picks Texas for New $22.6 Billion U.S. Plant](https://www.theinformation.com/briefings/tsmc-picks-texas-new-22-6-billion-u-s-chip-plant)  台積電持續擴大在美國的半導體製造布局，德州州長近日正式宣布，台積電已選定德州布拉佐斯縣作為全新晶圓廠的建設位址。"
-  },
-  {
     "date": "2026-12-17",
     "summary": "[Anthropic’s Rally and OpenAI ’s IPO Timing](https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing)  隨著人工智慧產業的資本規模持續擴大，市場對頂尖 AI 企業的財務表現與上市時程關注度顯著提升。Anthropic 在歷經公開市場的初次亮相後，近期股票展現"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-25",
     "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，近期正式發表 Rubin C"
+  },
+  {
+    "date": "2026-12-26",
+    "summary": "[xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise](https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/)  隨著人工智慧運算規模持續突破極限，基礎設施"
   }
 ]
