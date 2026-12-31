@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "summary": "[Washington’s China Crackdown Throw Asian Data Centers Into Chaos](https://www.theinformation.com/articles/washingtons-china-crackdown-throws-asian-data-centers-chaos)  美國商務部近期針對海外資料中心發布一項新規定，要求美國境外的資"
-  },
-  {
     "date": "2026-12-22",
     "summary": "[Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)  Anthropic 近日釋出超過 250 項由模型自動生成的科學猜想，涵蓋基因體學與自體免疫疾病等領域。  這項進"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2026-12-30",
     "summary": "[Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips](https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips)  在人工智慧硬體市場持續重組的背景下，基礎設施的資本投入正在達到全新規模"
+  },
+  {
+    "date": "2026-12-31",
+    "summary": "[NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI](https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai)  美國國家安全局與其他相關機構近日發布緊急建議，要"
   }
 ]
