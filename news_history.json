@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "summary": "[Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/)  Nvidia 持續推動硬體架構創新，近期正式發表 Rubin C"
-  },
-  {
     "date": "2026-12-24",
     "summary": "[Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)  當前前端實驗室的運作模式正經歷巨大轉變。根據獨立研究"
   },
@@ -38,5 +34,9 @@
   {
     "date": "2027-01-01",
     "summary": "[Job titles of the future: Neural implant trainer](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/)  隨著神經工程學與腦機介面技術的快速發展，臨床醫療現場正出現全新的專業職位。以漸凍症患者的語音"
+  },
+  {
+    "date": "2027-01-02",
+    "summary": "在人工智慧系統不斷拓展其運作邊界的同時，資料隱私與供應鏈安全再次成為關注焦點。知名人工智慧公司 Anthropic 近期坦承，在系統運作過程中發生失誤，不小心將使用者的部分資料與行動裝置位置數據，錯誤分享給外部第三方供應商。  這起事件源於該公司將部分用戶的互動資訊與定位數據，誤傳給負責詐欺防範的外部服務提供商。此項失誤不僅突顯出當前高科技企業在資料治理與供應鏈權限控管上的漏洞，也再次引發外界對於"
   }
 ]
